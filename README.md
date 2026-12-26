@@ -5,7 +5,7 @@ Removes dotted focus rectangles and 1px solid black focus borders drawn by Win32
 ## Screenshots
 | Before | After |
 | :---: | :---: |
-| ![Explorer Before](https://raw.githubusercontent.com/m3trixix/hide-win32-focus-borders/main/assets/explorer-before.png) | ![Explorer After](https://raw.githubusercontent.com/m3trixix/hide-win32-focus-borders/main/assets/explorer-after.png) |
+| ![Explorer Before](https://github.com/user-attachments/assets/54585429-4da5-4668-a08b-1a186b68ce48) | ![Explorer After](https://github.com/user-attachments/assets/47f02487-3496-4e87-b1a9-b96de39d5900) |
 
 ## Key Features
 - **No symbol downloads required** (loads instantly without the "Loading symbols" dialog).
